@@ -1,18 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://YOUR-SITE.pages.dev/</loc></url>
-  <url><loc>https://YOUR-SITE.pages.dev/about.html</loc></url>
-  <url><loc>https://YOUR-SITE.pages.dev/contact.html</loc></url>
-  <url><loc>https://YOUR-SITE.pages.dev/privacy.html</loc></url>
-  <url><loc>https://YOUR-SITE.pages.dev/terms.html</loc></url>
-  <url><loc>https://YOUR-SITE.pages.dev/tools/word-counter.html</loc></url>
-  <url><loc>https://YOUR-SITE.pages.dev/tools/case-converter.html</loc></url>
-  <url><loc>https://YOUR-SITE.pages.dev/tools/duplicate-lines.html</loc></url>
-  <url><loc>https://YOUR-SITE.pages.dev/tools/json-formatter.html</loc></url>
-  <url><loc>https://YOUR-SITE.pages.dev/tools/base64.html</loc></url>
-  <url><loc>https://YOUR-SITE.pages.dev/tools/url-encoder.html</loc></url>
-  <url><loc>https://YOUR-SITE.pages.dev/tools/text-to-slug.html</loc></url>
-  <url><loc>https://YOUR-SITE.pages.dev/tools/password-generator.html</loc></url>
-  <url><loc>https://YOUR-SITE.pages.dev/tools/percentage-calculator.html</loc></url>
-  <url><loc>https://YOUR-SITE.pages.dev/tools/age-calculator.html</loc></url>
+  <url><loc>https://bytebreezes-tools.sms468500.workers.dev
+/</loc></url>
+  <url><loc>https://bytebreezes-tools.sms468500.workers.dev
+/about.html</loc></url>
+  <url><loc>https://bytebreezes-tools.sms468500.workers.dev
+/contact.html</loc></url>
+  <url><loc>https://bytebreezes-tools.sms468500.workers.dev
+/privacy.html</loc></url>
+  <url><loc>https://bytebreezes-tools.sms468500.workers.dev
+/terms.html</loc></url>
+  <url><loc>https://bytebreezes-tools.sms468500.workers.dev
+/tools/word-counter.html</loc></url>
+  <url><loc>https://bytebreezes-tools.sms468500.workers.dev
+/tools/case-converter.html</loc></url>
+  <url><loc>https://bytebreezes-tools.sms468500.workers.dev
+/tools/duplicate-lines.html</loc></url>
+  <url><loc>https://bytebreezes-tools.sms468500.workers.dev
+/tools/json-formatter.html</loc></url>
+  <url><loc>https://bytebreezes-tools.sms468500.workers.dev
+/tools/base64.html</loc></url>
+  <url><loc>https://bytebreezes-tools.sms468500.workers.dev
+/tools/url-encoder.html</loc></url>
+  <url><loc>https://bytebreezes-tools.sms468500.workers.dev
+/tools/text-to-slug.html</loc></url>
+  <url><loc>https://bytebreezes-tools.sms468500.workers.dev
+/tools/password-generator.html</loc></url>
+  <url><loc>https://bytebreezes-tools.sms468500.workers.dev
+/tools/percentage-calculator.html</loc></url>
+  <url><loc>https://bytebreezes-tools.sms468500.workers.dev
+/tools/age-calculator.html</loc></url>
 </urlset>
